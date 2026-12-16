@@ -1,0 +1,9 @@
+config.php
+*.log
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+cache/
+tmp/
